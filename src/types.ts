@@ -1,11 +1,16 @@
 export type SectionParam = {
 	title: string;
 	headerID: string;
-	cards: Array<CardParam>;
 };
 
 export type CardParam = {
-	title: string;
-	sub: string;
-	text: string;
+	id: string;
+
+	name: string;
+	email: string;
+	foodItem: string;
+	foodType: string;
+	servings: string;
+	allergies: string;
+	notes: string;
 };

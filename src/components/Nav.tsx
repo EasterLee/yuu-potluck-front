@@ -8,8 +8,8 @@ export default function Nav({ sections }: { sections: Array<SectionParam> }) {
 			</div>
 			<div className="nav-body">
 				<ul className="nav-list">
-					{sections.map((val) => (
-						<li className="nav-item p-2">
+					{sections.map((val, idx) => (
+						<li key={idx} className="nav-item p-2">
 							<a
 								className="nav-a d-flex"
 								href={`#${val.headerID}`}
